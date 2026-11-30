@@ -24,7 +24,7 @@ content:
     fields:
       - name: trabalhos
         label: Peças
-        description: As peças aparecem no site nesta ordem. Deixe as mais bonitas primeiro.
+        description: "As peças aparecem no site nesta ordem. Deixe as mais bonitas primeiro. Depois de salvar, veja o resultado em https://joaq37.github.io/sorelle/ (espere 1 ou 2 minutos e recarregue)."
         type: object
         list:
           collapsible:
@@ -74,7 +74,7 @@ content:
     fields:
       - name: whatsapp
         label: WhatsApp
-        description: "Com 55 e DDD. Ex.: 55 73 99999-9999"
+        description: "Com 55 e DDD. Ex.: 55 73 99999-9999. Depois de salvar, veja o resultado em https://joaq37.github.io/sorelle/ (espere 1 ou 2 minutos e recarregue)."
         type: string
         required: true
       - name: instagram
@@ -126,6 +126,7 @@ content:
     fields:
       - name: titulo
         label: Título
+        description: "Depois de salvar, veja o resultado em https://joaq37.github.io/sorelle/ (espere 1 ou 2 minutos e recarregue)."
         type: string
         required: true
       - name: texto
@@ -147,7 +148,7 @@ content:
     fields:
       - name: depoimentos
         label: Depoimentos de clientes
-        description: Só depoimentos reais, com permissão da cliente. Se apagar todos, a seção some do site.
+        description: "Só depoimentos reais, com permissão da cliente. Se apagar todos, a seção some do site. Depois de salvar, veja o resultado em https://joaq37.github.io/sorelle/ (espere 1 ou 2 minutos e recarregue)."
         type: object
         list:
           collapsible:
@@ -174,6 +175,7 @@ content:
     fields:
       - name: perguntas
         label: Perguntas
+        description: "Depois de salvar, veja o resultado em https://joaq37.github.io/sorelle/ (espere 1 ou 2 minutos e recarregue)."
         type: object
         list:
           collapsible:
