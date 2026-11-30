@@ -38,9 +38,9 @@ site/
    nome `.pages.yml`, cole o conteúdo do arquivo e salve.
 5. Vá em **Settings → Pages** → em *Branch* escolha `main` e `/ (root)` → *Save*.
 6. Em 1 ou 2 minutos o site estará no ar em **`https://SEU-USUARIO.github.io/sorelle/`**.
-7. Em `index.html` (lápis ✏️ no GitHub), troque o `og:image` pelo endereço completo da imagem
-   (instrução no próprio arquivo). É o que faz aparecer a prévia bonita quando o link é
-   compartilhado no WhatsApp.
+7. Se o endereço do site mudar, atualize `og:url` e `og:image` no `index.html` com o endereço completo
+   (é o que faz aparecer a prévia bonita quando o link é
+   compartilhado no WhatsApp).
 
 ## 2. Ligar o painel de edição (uma vez só)
 
