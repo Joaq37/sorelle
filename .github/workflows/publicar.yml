@@ -63,6 +63,12 @@ jobs:
           rsync -a --exclude '.git' --exclude '.github' --exclude '_site' \
             --exclude 'README.md' --exclude '.pages.yml' --exclude '.gitkeep' ./ _site/
           touch _site/.nojekyll
+          # Versão nos links do CSS e do JS: o navegador baixa os arquivos novos
+          # a cada publicação em vez de usar a cópia guardada (cache).
+          versao=$(date -u +%Y%m%d%H%M%S)
+          sed -i -E "s#(href=\"css/estilo\.css)\"#\1?v=${versao}\"#; s#(src=\"js/site\.js)\"#\1?v=${versao}\"#" _site/index.html
+          grep -E "estilo\.css\?v=|site\.js\?v=" _site/index.html
+          printf '%s' "$versao" > _site/versao.txt
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

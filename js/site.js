@@ -7,6 +7,28 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
+  /* ---------- Versão nova publicada? ----------
+     O GitHub Pages deixa o navegador guardar a página por até 10 minutos.
+     Se já existe uma publicação mais nova, recarrega uma vez para mostrá-la. */
+  (function verificarVersao() {
+    const script = document.currentScript;
+    const minha = script && (script.src.match(/[?&]v=([^&]+)/) || [])[1];
+    if (!minha) return; // teste local: sem versão
+    fetch("versao.txt?nc=" + Date.now(), { cache: "no-store" })
+      .then((r) => (r.ok ? r.text() : ""))
+      .then((publicada) => {
+        publicada = publicada.trim();
+        if (!publicada || publicada === minha) return;
+        const chave = "sorelle-recarregou-" + publicada;
+        try {
+          if (sessionStorage.getItem(chave)) return; // já tentou: não fica recarregando
+          sessionStorage.setItem(chave, "1");
+        } catch (e) { return; }
+        location.reload();
+      })
+      .catch(() => {});
+  })();
+
   const ARQUIVOS = ["geral", "trabalhos", "encomendas", "sobre", "depoimentos", "perguntas"];
 
   Promise.all(ARQUIVOS.map((nome) =>
