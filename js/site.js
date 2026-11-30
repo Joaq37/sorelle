@@ -16,7 +16,7 @@
   )).then((partes) => {
     const D = Object.assign({}, ...partes);
     if (location.protocol === "file:") {
-      D.aviso = { ativo: true, texto: "Para ver o site no computador, abra pelo servidor local (veja o LEIA-ME)." };
+      D.aviso = { ativo: true, texto: "Para ver o site no computador, abra pelo servidor local (veja o README)." };
     }
     iniciar(D);
   });
