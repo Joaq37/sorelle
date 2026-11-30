@@ -1,0 +1,24 @@
+{
+  "perguntas": [
+    {
+      "pergunta": "Como faço um pedido?",
+      "resposta": "É só tocar em qualquer botão “Fazer pedido” do site. Ele abre o WhatsApp com uma mensagem pronta, e você só completa contando o que deseja. A gente responde e combina todos os detalhes com você."
+    },
+    {
+      "pergunta": "Vocês fazem peças personalizadas?",
+      "resposta": "Sim! Cores, nomes, tamanhos e temas podem ser adaptados. Se tiver uma foto de referência, mande junto na conversa."
+    },
+    {
+      "pergunta": "Qual o prazo de produção?",
+      "resposta": "Cada peça é feita à mão, então o prazo depende do tipo de peça e da quantidade. Conte o que você precisa e para quando, e a gente te passa uma data certinha."
+    },
+    {
+      "pergunta": "Como funciona o pagamento?",
+      "resposta": "As formas de pagamento são combinadas pelo WhatsApp na hora do pedido."
+    },
+    {
+      "pergunta": "Vocês entregam ou enviam?",
+      "resposta": "Combinamos a melhor forma de entrega ou envio para a sua região pelo WhatsApp."
+    }
+  ]
+}

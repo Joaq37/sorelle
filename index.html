@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorelle · Arte e Decoração feita à mão</title>
+  <meta name="description" content="Peças de arte e decoração feitas à mão, do seu jeito. Veja os trabalhos da Sorelle e faça seu pedido direto pelo WhatsApp.">
+  <meta name="theme-color" content="#F8FBEA">
+
+  <!-- Como o link aparece quando compartilhado no WhatsApp, Instagram, Facebook.
+       Depois de publicar, troque "assets/marca/compartilhar.jpg" no og:image pelo endereço completo,
+       ex.: https://SEU-USUARIO.github.io/sorelle/assets/marca/compartilhar.jpg  (o WhatsApp precisa do endereço completo) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sorelle · Arte e Decoração">
+  <meta property="og:description" content="Peças feitas à mão, do seu jeito. Faça seu pedido pelo WhatsApp.">
+  <meta property="og:image" content="assets/marca/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/marca/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&family=Ms+Madi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <a class="pular" href="#trabalhos">Pular para os trabalhos</a>
+
+  <div class="aviso" id="aviso" hidden></div>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="topo" id="topo">
+    <div class="topo__inner">
+      <a href="#inicio" class="topo__logo" aria-label="Sorelle, início">
+        <img src="assets/marca/logo.svg" alt="Sorelle arte e decoração" width="180" height="102">
+      </a>
+      <nav class="topo__nav" aria-label="Principal">
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao--pequeno js-whats" href="#" data-origem="topo">
+        <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+        Fazer pedido
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ INÍCIO ============ -->
+    <section class="hero" id="inicio">
+      <svg class="onda onda--topo" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true"><use href="#onda"/></svg>
+      <div class="hero__inner">
+        <div class="hero__texto">
+          <p class="roteiro">arte e decoração</p>
+          <h1>Peças feitas à mão para deixar sua casa com a <em>sua cara</em></h1>
+          <p class="hero__sub">Cada peça é criada com carinho, uma a uma, e pode ser personalizada do seu jeito. Escolha uma inspiração ou conte sua ideia.</p>
+          <div class="hero__acoes">
+            <a class="botao js-whats" href="#" data-origem="hero">
+              <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+              Quero fazer meu pedido
+            </a>
+            <a class="botao botao--contorno" href="#trabalhos">Ver trabalhos</a>
+          </div>
+          <ul class="selos">
+            <li><span class="selo__ponto"></span>Feito à mão</li>
+            <li><span class="selo__ponto"></span>Personalizado</li>
+            <li><span class="selo__ponto"></span>Atendimento direto no WhatsApp</li>
+          </ul>
+        </div>
+        <div class="hero__mosaico" id="mosaico" aria-label="Trabalhos em destaque"></div>
+      </div>
+
+      <!-- Destaques no estilo do Instagram -->
+      <nav class="destaques" aria-label="Atalhos">
+        <a href="#trabalhos" class="destaque" style="--fundo:var(--ouro);--letra:var(--terracota)">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><path id="arco1" d="M25.96 25.96 A34 34 0 1 1 71.9 76"/><text><textPath href="#arco1" startOffset="4%">fazendo arte</textPath></text></svg>
+          <span>trabalhos</span>
+        </a>
+        <a href="#como-funciona" class="destaque" style="--fundo:var(--areia);--letra:var(--terracota)">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><path id="arco2" d="M25.96 25.96 A34 34 0 1 1 71.9 76"/><text><textPath href="#arco2" startOffset="4%">ideias</textPath></text></svg>
+          <span>como pedir</span>
+        </a>
+        <a href="#personalizados" class="destaque" style="--fundo:var(--marrom);--letra:var(--areia)">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><path id="arco3" d="M25.96 25.96 A34 34 0 1 1 71.9 76"/><text><textPath href="#arco3" startOffset="4%">fora da caixa</textPath></text></svg>
+          <span>personalizados</span>
+        </a>
+        <a href="#sobre" class="destaque" style="--fundo:var(--oliva);--letra:var(--areia)">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><path id="arco4" d="M25.96 25.96 A34 34 0 1 1 71.9 76"/><text><textPath href="#arco4" startOffset="4%">as duas</textPath></text></svg>
+          <span>sobre nós</span>
+        </a>
+        <a href="#depoimentos" class="destaque js-tem-depoimentos" style="--fundo:var(--terracota);--letra:var(--areia)">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><path id="arco5" d="M25.96 25.96 A34 34 0 1 1 71.9 76"/><text><textPath href="#arco5" startOffset="4%">depoimentos</textPath></text></svg>
+          <span>clientes</span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- ============ TRABALHOS ============ -->
+    <section class="secao" id="trabalhos">
+      <div class="secao__inner">
+        <header class="secao__titulo">
+          <p class="roteiro">fazendo arte</p>
+          <h2>Trabalhos que já saíram daqui</h2>
+          <p>Toque em uma peça para ver de perto. Gostou? Peça uma igual ou parecida, do seu jeito.</p>
+        </header>
+
+        <div class="filtros" id="filtros" role="tablist" aria-label="Filtrar por categoria"></div>
+        <ul class="galeria" id="galeria"></ul>
+      </div>
+    </section>
+
+    <!-- ============ PERSONALIZADOS ============ -->
+    <section class="faixa" id="personalizados">
+      <div class="faixa__inner">
+        <img class="faixa__icone" src="assets/marca/icone.svg" alt="" width="96" height="96">
+        <div>
+          <p class="roteiro roteiro--claro">fora da caixa</p>
+          <h2>Não achou o que procura? A gente cria pra você.</h2>
+          <p>Tem uma ideia, uma foto de referência ou uma data especial chegando? Conte pra gente e criamos uma peça única.</p>
+        </div>
+        <a class="botao botao--claro js-whats" href="#" data-tipo="personalizado" data-origem="personalizados">
+          <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+          Contar minha ideia
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="secao" id="como-funciona">
+      <div class="secao__inner">
+        <header class="secao__titulo">
+          <p class="roteiro">ideias</p>
+          <h2>Como fazer seu pedido</h2>
+          <p>Simples, rápido e sem compromisso.</p>
+        </header>
+        <ol class="passos">
+          <li>
+            <span class="passo__num">1</span>
+            <h3>Escolha ou imagine</h3>
+            <p>Navegue pelos trabalhos e escolha uma inspiração, ou pense na peça que você gostaria.</p>
+          </li>
+          <li>
+            <span class="passo__num">2</span>
+            <h3>Chame no WhatsApp</h3>
+            <p>Toque em “Fazer pedido”. A mensagem já vai pronta, é só completar com o que você quer.</p>
+          </li>
+          <li>
+            <span class="passo__num">3</span>
+            <h3>Combine e receba</h3>
+            <p>Combinamos com você cores, detalhes, prazo e valor. Depois é só esperar sua peça chegar.</p>
+          </li>
+        </ol>
+        <div class="centro">
+          <a class="botao js-whats" href="#" data-origem="como-funciona">
+            <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+            Começar meu pedido
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="secao secao--alt" id="sobre">
+      <div class="secao__inner sobre">
+        <div class="sobre__imagem">
+          <!-- A foto pode ser trocada pelo painel (Sobre nós → Foto) -->
+          <img src="assets/marca/submarca.svg" alt="" width="320" height="308" class="sobre__marca">
+        </div>
+        <div class="sobre__texto">
+          <p class="roteiro">as duas</p>
+          <!-- Título, texto e foto desta seção vêm de dados/sobre.json (painel → Sobre nós) -->
+          <h2 id="sobre-titulo">Quem está por trás da Sorelle</h2>
+          <div id="sobre-paragrafos"></div>
+          <a class="botao botao--contorno js-whats" href="#" data-origem="sobre">
+            <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+            Conversar com a gente
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEPOIMENTOS ============ -->
+    <section class="secao" id="depoimentos" hidden>
+      <div class="secao__inner">
+        <header class="secao__titulo">
+          <p class="roteiro">depoimentos</p>
+          <h2>Quem já recebeu uma Sorelle</h2>
+        </header>
+        <ul class="depoimentos" id="lista-depoimentos"></ul>
+      </div>
+    </section>
+
+    <!-- ============ DÚVIDAS ============ -->
+    <section class="secao secao--alt" id="duvidas">
+      <div class="secao__inner secao__inner--estreito">
+        <header class="secao__titulo">
+          <p class="roteiro">dúvidas</p>
+          <h2>Perguntas frequentes</h2>
+        </header>
+        <div class="perguntas" id="lista-perguntas"></div>
+        <p class="centro mais-duvidas">Ficou alguma dúvida? <a class="js-whats" href="#" data-origem="duvidas">Chame no WhatsApp</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ CHAMADA FINAL ============ -->
+    <section class="final">
+      <svg class="onda onda--base" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true"><use href="#onda"/></svg>
+      <div class="final__inner">
+        <img src="assets/marca/icone.svg" alt="" width="88" height="88">
+        <h2>Vamos criar algo especial?</h2>
+        <p>Mande uma mensagem e conte o que você imaginou. A resposta vem pelo WhatsApp mesmo.</p>
+        <a class="botao botao--grande js-whats" href="#" data-origem="final">
+          <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+          Fazer meu pedido
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="rodape">
+    <div class="rodape__inner">
+      <img src="assets/marca/logo.svg" alt="Sorelle arte e decoração" width="150" height="85">
+      <ul class="rodape__links">
+        <li><a class="js-whats" href="#" data-origem="rodape"><svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>WhatsApp</a></li>
+        <li id="link-instagram" hidden><a href="#" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ico-insta"/></svg><span></span></a></li>
+        <li id="cidade" hidden><svg class="ico" aria-hidden="true"><use href="#ico-local"/></svg><span></span></li>
+      </ul>
+      <p class="rodape__copy">© <span id="ano"></span> Sorelle · arte e decoração · feito à mão com carinho</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante -->
+  <a class="flutuante js-whats" href="#" data-origem="flutuante" aria-label="Fazer pedido pelo WhatsApp">
+    <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+    <span>Fazer pedido</span>
+  </a>
+
+  <!-- Visualização ampliada da peça -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-titulo">
+    <button class="lightbox__fechar" type="button" data-fechar aria-label="Fechar">×</button>
+    <div class="lightbox__corpo">
+      <div class="lightbox__midia">
+        <div class="lightbox__foto" id="lb-foto"></div>
+        <button class="lightbox__nav lightbox__nav--ant" type="button" id="lb-ant" aria-label="Foto anterior">‹</button>
+        <button class="lightbox__nav lightbox__nav--prox" type="button" id="lb-prox" aria-label="Próxima foto">›</button>
+        <div class="lightbox__pontos" id="lb-pontos"></div>
+      </div>
+      <div class="lightbox__info">
+        <p class="lightbox__cat" id="lb-cat"></p>
+        <h3 id="lb-titulo"></h3>
+        <p id="lb-desc"></p>
+        <a class="botao" id="lb-botao" href="#" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
+          Quero uma assim
+        </a>
+        <p class="lightbox__nota">Abre o WhatsApp com o nome desta peça na mensagem.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Ícones e formas reutilizáveis -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ico-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.4.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.88.98 6.66 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.42-9.43 9.42m8.02-17.44A11.27 11.27 0 0 0 12.05.75C5.8.75.7 5.84.7 12.1c0 2 .52 3.95 1.52 5.67L.6 23.25l5.6-1.47a11.33 11.33 0 0 0 5.85 1.49c6.25 0 11.35-5.1 11.35-11.35 0-3.03-1.18-5.88-3.33-8.02"/></symbol>
+    <symbol id="ico-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 2.8h10A4.2 4.2 0 0 1 21.2 7v10a4.2 4.2 0 0 1-4.2 4.2H7A4.2 4.2 0 0 1 2.8 17V7A4.2 4.2 0 0 1 7 2.8Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="ico-local" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5Z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="onda" viewBox="0 0 600 220">
+      <path fill="var(--areia)" d="M0 0H600C565 22 548 58 480 70C405 84 352 64 296 92C232 124 186 188 104 178C58 172 30 192 0 212Z"/>
+      <path fill="none" stroke="var(--oliva)" stroke-width="1.6" vector-effect="non-scaling-stroke" d="M0 168C62 152 118 172 176 160C246 146 300 78 356 80C414 82 452 98 504 70C546 48 566 14 604 2"/>
+    </symbol>
+  </svg>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

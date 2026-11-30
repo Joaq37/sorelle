@@ -1,0 +1,190 @@
+# Configuração do painel de edição (Pages CMS · https://app.pagescms.org)
+# Cada item de "content" vira um menu no painel.
+# O site lê estes mesmos arquivos da pasta dados/.
+
+media:
+  - name: fotos
+    label: Fotos
+    input: assets/fotos
+    output: /assets/fotos
+    categories: [image]
+    rename: safe
+
+settings:
+  content:
+    merge: true
+
+content:
+  # ------------------------------------------------------------------
+  - name: trabalhos
+    label: Trabalhos (portfólio)
+    type: file
+    path: dados/trabalhos.json
+    operations: false
+    fields:
+      - name: trabalhos
+        label: Peças
+        description: As peças aparecem no site nesta ordem. Deixe as mais bonitas primeiro.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {titulo} ({categoria})"
+        fields:
+          - name: titulo
+            label: Nome da peça
+            description: Aparece no site e na mensagem do WhatsApp ("me encantei com a peça ...").
+            type: string
+            required: true
+            options:
+              maxlength: 60
+          - name: categoria
+            label: Categoria
+            description: "Os filtros do site são criados a partir daqui. Escreva sempre do mesmo jeito (ex.: Decoração, Presentes, Datas especiais, Personalizados)."
+            type: string
+            required: true
+            options:
+              maxlength: 30
+          - name: descricao
+            label: Descrição curta
+            description: Uma ou duas frases. Material, tamanho, ocasião.
+            type: text
+            options:
+              maxlength: 240
+          - name: fotos
+            label: Fotos
+            description: A primeira foto é a capa. Fotos quadradas ou em pé ficam melhores.
+            type: image
+            options:
+              multiple:
+                max: 8
+              unique: true
+          - name: destaque
+            label: Destaque no topo do site
+            description: Ligue em até 3 peças, as mais bonitas.
+            type: boolean
+            default: false
+
+  # ------------------------------------------------------------------
+  - name: geral
+    label: Contato e avisos
+    type: file
+    path: dados/geral.json
+    operations: false
+    fields:
+      - name: whatsapp
+        label: WhatsApp
+        description: "Com 55 e DDD. Ex.: 55 73 99999-9999"
+        type: string
+        required: true
+      - name: instagram
+        label: Instagram
+        description: "Ex.: @sorelleartesanato. Deixe vazio para esconder."
+        type: string
+      - name: cidade
+        label: Cidade
+        description: Aparece no rodapé. Deixe vazio para esconder.
+        type: string
+      - name: aviso
+        label: Aviso no topo do site
+        description: Ótimo para datas comemorativas (Natal, Dia das Mães...).
+        type: object
+        fields:
+          - name: ativo
+            label: Mostrar o aviso
+            type: boolean
+          - name: texto
+            label: Texto do aviso
+            type: string
+            options:
+              maxlength: 120
+      - name: mensagens
+        label: Mensagens automáticas do WhatsApp
+        description: "Texto que já aparece escrito quando a cliente toca no botão. Termine com um convite (ex.: \"O que eu gostaria: \") para ela só completar."
+        type: object
+        fields:
+          - name: padrao
+            label: Botão "Fazer pedido"
+            type: text
+            required: true
+          - name: peca
+            label: Botão "Quero uma assim" (em cada peça)
+            description: "{peca} é trocado automaticamente pelo nome da peça. Não apague."
+            type: text
+            required: true
+          - name: personalizado
+            label: Botão "Contar minha ideia"
+            type: text
+            required: true
+
+  # ------------------------------------------------------------------
+  - name: sobre
+    label: Sobre nós
+    type: file
+    path: dados/sobre.json
+    operations: false
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: texto
+        label: Texto
+        description: Deixe uma linha em branco entre os parágrafos.
+        type: text
+        required: true
+      - name: foto
+        label: Foto
+        description: Opcional. Uma foto de quem faz as peças, ou fazendo as peças. Se ficar vazio, aparece o símbolo da marca.
+        type: image
+
+  # ------------------------------------------------------------------
+  - name: depoimentos
+    label: Depoimentos
+    type: file
+    path: dados/depoimentos.json
+    operations: false
+    fields:
+      - name: depoimentos
+        label: Depoimentos de clientes
+        description: Só depoimentos reais, com permissão da cliente. Se apagar todos, a seção some do site.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {nome}"
+        fields:
+          - name: texto
+            label: Depoimento
+            type: text
+            required: true
+          - name: nome
+            label: Nome da cliente
+            type: string
+          - name: peca
+            label: Peça que ela comprou
+            type: string
+
+  # ------------------------------------------------------------------
+  - name: perguntas
+    label: Perguntas frequentes
+    type: file
+    path: dados/perguntas.json
+    operations: false
+    fields:
+      - name: perguntas
+        label: Perguntas
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {pergunta}"
+        fields:
+          - name: pergunta
+            label: Pergunta
+            type: string
+            required: true
+          - name: resposta
+            label: Resposta
+            type: text
+            required: true

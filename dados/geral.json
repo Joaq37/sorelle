@@ -1,0 +1,14 @@
+{
+  "whatsapp": "+55 73 9153-8845",
+  "instagram": "@sorelleartesanato",
+  "cidade": "Ilhéus-BA",
+  "aviso": {
+    "ativo": true,
+    "texto": "Encomendas de Natal abertas · peça com antecedência e garanta a sua 🎄"
+  },
+  "mensagens": {
+    "padrao": "Olá, Sorelle! 🌼 Vim pelo site e gostaria de fazer um pedido.\n\nO que eu gostaria: ",
+    "peca": "Olá, Sorelle! 🌼 Vim pelo site e me encantei com a peça “{peca}”. Gostaria de fazer um pedido parecido.\n\nDetalhes do que eu quero: ",
+    "personalizado": "Olá, Sorelle! 🌼 Vim pelo site e tenho uma ideia de peça personalizada.\n\nMinha ideia: "
+  }
+}

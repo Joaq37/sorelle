@@ -1,0 +1,19 @@
+{
+  "depoimentos": [
+    {
+      "texto": "Espaço para o depoimento de uma cliente. Peça para quem já comprou mandar uma mensagem contando o que achou e cole aqui.",
+      "nome": "Nome da cliente",
+      "peca": "Peça que ela comprou"
+    },
+    {
+      "texto": "Depoimentos reais são o que mais convence uma nova cliente. Dois ou três já fazem diferença.",
+      "nome": "Nome da cliente",
+      "peca": "Peça que ela comprou"
+    },
+    {
+      "texto": "Dica: depois de entregar um pedido, mande uma mensagem pedindo uma foto da peça na casa da cliente.",
+      "nome": "Nome da cliente",
+      "peca": "Peça que ela comprou"
+    }
+  ]
+}
