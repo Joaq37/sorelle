@@ -444,13 +444,22 @@
 
     /* ---------- Rodapé ---------- */
     if (G.instagram) {
+      const user = String(G.instagram).trim().replace(/^@/, "").replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/\/.*$/, "");
+      const url = "https://instagram.com/" + encodeURIComponent(user);
+      // rodapé
       const li = $("#link-instagram");
-      const user = String(G.instagram).trim().replace(/^@/, "");
       const a = $("a", li);
-      a.href = "https://instagram.com/" + encodeURIComponent(user);
-      a.dataset.evento = "instagram";
+      a.href = url;
+      a.dataset.evento = "instagram-rodape";
       $("span", li).textContent = "@" + user;
       li.hidden = false;
+      // cabeçalho fixo
+      const topoInsta = $("#topo-insta");
+      topoInsta.href = url;
+      topoInsta.dataset.evento = "instagram-topo";
+      topoInsta.setAttribute("aria-label", "Instagram da Sorelle: @" + user);
+      $("span", topoInsta).textContent = "@" + user;
+      topoInsta.hidden = false;
     }
     if (G.cidade) {
       const li = $("#cidade");

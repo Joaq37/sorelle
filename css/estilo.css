@@ -152,6 +152,19 @@ p { margin: 0 0 1em; }
 }
 .topo__nav a:hover::after { transform: scaleX(1); }
 
+/* Instagram no cabeçalho fixo */
+.topo__insta {
+  display: inline-flex; align-items: center; gap: 7px; flex: none;
+  color: var(--terracota); text-decoration: none;
+  font-size: .84rem; font-weight: 600; letter-spacing: .01em;
+  border: 1px solid rgba(180, 47, 15, .35); border-radius: 999px;
+  padding: .5em .95em .5em .75em;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.topo__insta .ico { width: 1.25em; height: 1.25em; }
+.topo__insta:hover { background: var(--terracota); border-color: var(--terracota); color: #fff; }
+.topo__pedido { flex: none; }
+
 /* ---------- Ondas decorativas ---------- */
 .onda { position: absolute; pointer-events: none; z-index: 0; }
 .onda--topo { top: 0; left: 0; width: min(46vw, 560px); height: min(13vw, 150px); }
@@ -388,9 +401,26 @@ p { margin: 0 0 1em; }
 .surge.visto { opacity: 1; transform: none; }
 
 /* ---------- Responsivo ---------- */
-@media (max-width: 960px) {
+/* Cabeçalho: menu some antes do resto, para o @ do Instagram e o botão caberem */
+@media (max-width: 1280px) {
+  .topo__nav { gap: 20px; }
+  .topo__nav a { letter-spacing: .1em; }
+}
+@media (max-width: 1160px) {
   .topo__nav { display: none; }
-  .topo__inner > .botao { margin-left: auto; }
+  .topo__insta { margin-left: auto; }
+}
+.topo__insta[hidden] + .topo__pedido { margin-left: auto; }
+@media (max-width: 600px) {
+  .topo__insta { font-size: .74rem; gap: 5px; padding: .45em .7em .45em .55em; }
+  .topo__pedido { width: 42px; height: 42px; padding: 0; border-radius: 50%; }
+  .topo__pedido .ico { width: 1.35em; height: 1.35em; }
+  .topo__pedido-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media (max-width: 340px) {
+  .topo__insta .ico { display: none; }
+}
+@media (max-width: 960px) {
   .hero { padding-top: 40px; }
   .hero__inner { grid-template-columns: 1fr; gap: 40px; }
   .hero__texto { padding-top: 24px; }

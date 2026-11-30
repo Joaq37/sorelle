@@ -48,9 +48,14 @@
         <a href="#sobre">Sobre</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
-      <a class="botao botao--pequeno js-whats" href="#" data-origem="topo">
+      <!-- O @ vem de dados/geral.json (painel → Contato e avisos → Instagram) -->
+      <a class="topo__insta" id="topo-insta" href="#" target="_blank" rel="noopener" hidden>
+        <svg class="ico" aria-hidden="true"><use href="#ico-insta"/></svg>
+        <span></span>
+      </a>
+      <a class="botao botao--pequeno topo__pedido js-whats" href="#" data-origem="topo" aria-label="Fazer pedido pelo WhatsApp">
         <svg class="ico" aria-hidden="true"><use href="#ico-whats"/></svg>
-        Fazer pedido
+        <span class="topo__pedido-texto">Fazer pedido</span>
       </a>
     </div>
   </header>
