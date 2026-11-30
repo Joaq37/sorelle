@@ -4,56 +4,80 @@
       "titulo": "Nome da peça",
       "categoria": "Decoração",
       "descricao": "Uma frase curta sobre a peça: material, tamanho ou para que ocasião.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": true
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Presentes",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": true
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Datas especiais",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": true
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Decoração",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": false
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Personalizados",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": false
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Presentes",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": false
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Datas especiais",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": false
     },
     {
       "titulo": "Nome da peça",
       "categoria": "Decoração",
       "descricao": "Uma frase curta sobre a peça.",
+      "preco": "",
+      "disponibilidade": "nenhum",
       "fotos": [],
+      "video": "",
       "destaque": false
     }
   ]

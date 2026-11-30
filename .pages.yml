@@ -1,13 +1,21 @@
 # Configuração do painel de edição (Pages CMS · https://app.pagescms.org)
 # Cada item de "content" vira um menu no painel.
 # O site lê estes mesmos arquivos da pasta dados/.
+# Fotos e vídeos enviados são diminuídos automaticamente antes de publicar
+# (.github/workflows/publicar.yml).
 
 media:
   - name: fotos
     label: Fotos
     input: assets/fotos
     output: /assets/fotos
-    categories: [image]
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+  - name: videos
+    label: Vídeos
+    input: assets/videos
+    output: /assets/videos
+    extensions: [mp4, mov, webm, m4v]
     rename: safe
 
 settings:
@@ -51,14 +59,37 @@ content:
             type: text
             options:
               maxlength: 240
+          - name: preco
+            label: Preço (opcional)
+            description: "Ex.: a partir de R$ 45. Deixe vazio para não mostrar preço."
+            type: string
+            options:
+              maxlength: 40
+          - name: disponibilidade
+            label: Selo na foto
+            description: '"Pronta entrega" também cria um filtro com esse nome no site.'
+            type: select
+            default: nenhum
+            options:
+              values:
+                - { value: nenhum, label: Sem selo }
+                - { value: Pronta entrega, label: Pronta entrega }
+                - { value: Sob encomenda, label: Sob encomenda }
           - name: fotos
             label: Fotos
-            description: A primeira foto é a capa. Fotos quadradas ou em pé ficam melhores.
+            description: A primeira foto é a capa. Fotos quadradas ou em pé ficam melhores. Fotos grandes são diminuídas automaticamente.
             type: image
             options:
+              media: fotos
               multiple:
                 max: 8
               unique: true
+          - name: video
+            label: Vídeo curto (opcional)
+            description: Até uns 20 segundos, mostrando a peça ou o processo. Aparece depois das fotos. O vídeo é diminuído automaticamente e fica sem som.
+            type: file
+            options:
+              media: videos
           - name: destaque
             label: Destaque no topo do site
             description: Ligue em até 3 peças, as mais bonitas.
@@ -87,7 +118,7 @@ content:
         type: string
       - name: aviso
         label: Aviso no topo do site
-        description: Ótimo para datas comemorativas (Natal, Dia das Mães...).
+        description: Ótimo para datas comemorativas (Natal, Dia das Mães...). Use as datas para o aviso aparecer e sumir sozinho.
         type: object
         fields:
           - name: ativo
@@ -98,6 +129,20 @@ content:
             type: string
             options:
               maxlength: 120
+          - name: inicio
+            label: Mostrar a partir de (opcional)
+            description: Deixe vazio para mostrar desde já.
+            type: date
+            default: ""
+            options:
+              format: yyyy-MM-dd
+          - name: fim
+            label: Esconder depois de (opcional)
+            description: Último dia em que o aviso aparece. Deixe vazio para não esconder sozinho.
+            type: date
+            default: ""
+            options:
+              format: yyyy-MM-dd
       - name: mensagens
         label: Mensagens automáticas do WhatsApp
         description: "Texto que já aparece escrito quando a cliente toca no botão. Termine com um convite (ex.: \"O que eu gostaria: \") para ela só completar."
@@ -116,6 +161,46 @@ content:
             label: Botão "Contar minha ideia"
             type: text
             required: true
+          - name: quantidade
+            label: Botão "Pedir orçamento" (encomendas em quantidade)
+            type: text
+            required: true
+      - name: goatcounter
+        label: Estatísticas (GoatCounter)
+        description: "Código da conta no goatcounter.com (ex.: sorelle). Com ele, o site conta visitas e cliques no WhatsApp. Deixe vazio para desligar."
+        type: string
+
+  # ------------------------------------------------------------------
+  - name: encomendas
+    label: Encomendas em quantidade
+    type: file
+    path: dados/encomendas.json
+    operations: false
+    fields:
+      - name: ativo
+        label: Mostrar esta seção no site
+        description: "Depois de salvar, veja o resultado em https://joaq37.github.io/sorelle/ (espere 1 ou 2 minutos e recarregue)."
+        type: boolean
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: texto
+        label: Texto
+        description: Deixe uma linha em branco entre os parágrafos.
+        type: text
+        required: true
+      - name: ocasioes
+        label: Ocasiões
+        description: "Aparecem como etiquetas (ex.: Casamentos, Batizados, Empresas)."
+        type: string
+        list: true
+      - name: foto
+        label: Foto
+        description: Opcional. De preferência uma foto de várias lembrancinhas juntas.
+        type: image
+        options:
+          media: fotos
 
   # ------------------------------------------------------------------
   - name: sobre
@@ -138,6 +223,8 @@ content:
         label: Foto
         description: Opcional. Uma foto de quem faz as peças, ou fazendo as peças. Se ficar vazio, aparece o símbolo da marca.
         type: image
+        options:
+          media: fotos
 
   # ------------------------------------------------------------------
   - name: depoimentos
